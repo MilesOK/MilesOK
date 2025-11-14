@@ -2,8 +2,8 @@
 
 **Welcome to my GitHub profile!**
 
-I'm passionate about software development, open-source collaboration, and building meaningful digital experiences.  
-Here you'll find my projects, experiments, and contributions as I continue to grow in the tech ecosystem.
+* I'm passionate about software development, open-source collaboration, and building meaningful digital experiences.  
+* Here you'll find my projects, experiments, and contributions as I continue to grow in the tech ecosystem.
 
 ---
 
