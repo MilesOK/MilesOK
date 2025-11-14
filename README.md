@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Wisdom Miles 🧠
 
-<!--
-**MilesOK/MilesOK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Welcome to my GitHub profile!**
 
-Here are some ideas to get you started:
+I'm passionate about software development, open-source collaboration, and building meaningful digital experiences.  
+Here you'll find my projects, experiments, and contributions as I continue to grow in the tech ecosystem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔗 Connect With Me
+
+<p align="left">
+  <a href="https://x.com/WisdomMiles5" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Profile"/>
+  </a>
+  
+  <a href="https://www.linkedin.com/in/wisdom-okon-b878b2235/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+  </a>
+</p>
+
+---
+
+## 🛠️ Technologies & Tools
+
+- **Languages:** JavaScript, HTML, CSS  
+- **Frameworks:** React
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Sleek UI design, Web Apps and sites
+
+---
+
+## 🚀 About Me
+
+- 👯 Open to collaborating on **open-source**, **web apps**, or **community-driven projects**  
+- 💬 Ask me about **frontend development, APIs**  
+- 🎯 Goal: Build solutions that scale & make a real impact  
