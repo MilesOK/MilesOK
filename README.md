@@ -24,7 +24,7 @@
 ## 🛠️ Technologies & Tools
 
 - **Languages:** JavaScript, HTML, CSS  
-- **Frameworks:** React
+- **Frameworks:** React, typescript, NextJS 
 - **Tools:** Git, GitHub, VS Code
 - **Interests:** Sleek UI design, Web Apps and sites
 
